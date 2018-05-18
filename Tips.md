@@ -1,4 +1,4 @@
-## How to make the most how of nbconvert
+## How to make the most out of nbconvert
 1. Want to remove page numbers? Add ```\pagenumbering{gobble}``` to a raw cell at the top of the notebook.
 2. Want to set page numbers to start at a specific number? Add ```\setcounter{page}{number_here}``` to a raw cell at the top of the notebook.
 3. Want to re-add the maketitle? Add:
