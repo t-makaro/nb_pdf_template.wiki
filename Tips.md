@@ -14,8 +14,11 @@ to a raw cell at the top of the notebook to customize the maketitle.
 4. If using Pandas (as pd), try:
 ```
 pd.set_option('display.latex.repr', True)
+pd.set_option('display.latex.longtable', True)
 ```
 at the start of your notebook. This should add nice formating of pandas dataframes in the conversion.
+
+5. Add ```\tableofcontents``` to a raw cell to get a table of contents.
 
 ## Workarounds for nbconvert limitations
 
