@@ -22,9 +22,9 @@ at the start of your notebook. This should add nice formating of pandas datafram
 
 ## Workarounds for nbconvert limitations
 
-5. Typing ```\insertword``` in a markdown cell in Jupyter Notebook can cause conversion to fail since LaTeX will attempt to compile the command. Instead use ```\\insertword``` since markdown will only render one backslash, and the conversion will use a plain text backslash.
+6. Typing ```\insertword``` in a markdown cell in Jupyter Notebook can cause conversion to fail since LaTeX will attempt to compile the command. Instead use ```\\insertword``` since markdown will only render one backslash, and the conversion will use a plain text backslash.
 
-6. 
+7. 
 ```
 $ equation $
 ```
@@ -34,4 +34,4 @@ $equation$
 ```
 will succeed. (This is a limitation of Pandoc on which nbconvert depends)
 
-7. When making a list in a markdown cell, include a blank line before the list. This will allow for proper conversion of the list in the final pdf.
+8. When making a list in a markdown cell, include a blank line before the list. This will allow for proper conversion of the list in the final pdf.
